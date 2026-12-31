@@ -93,7 +93,7 @@ fn number(doc: &Document, o: &Object) -> Option<f64> {
     let (_, o) = doc.dereference(o).ok()?;
     match o {
         Object::Integer(i) => Some(*i as f64),
-        Object::Real(r) => Some(f64::from(*r)),
+        Object::Real(r) => Some(*r),
         _ => None,
     }
 }
