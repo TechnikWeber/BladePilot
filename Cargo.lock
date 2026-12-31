@@ -131,9 +131,9 @@ checksum = "76a2e8124351fda1ef8aaaa3bbd7ebbcb486bbcd4225aca0aa0d84bb2db8fecb"
 
 [[package]]
 name = "arrayvec"
-version = "0.7.8"
+version = "0.7.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d3fb67a6e08acf24fdeccbac2cb6ac4305825bd1f117462e0e6f2f193345ad56"
+checksum = "47a64a0fd06e123e9e3cf3ad01432af17dcab8185e8023edcf184fe696f9675d"
 
 [[package]]
 name = "atk"
@@ -231,7 +231,7 @@ dependencies = [
 name = "bladepilot-capture"
 version = "0.10.0"
 dependencies = [
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
 ]
 
 [[package]]
@@ -260,7 +260,7 @@ dependencies = [
  "image",
  "kurbo",
  "lopdf",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
  "tiny-skia",
  "usvg",
 ]
@@ -296,7 +296,7 @@ dependencies = [
  "bladepilot-sim",
  "craft-plotter",
  "nusb",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
  "windows-sys 0.61.2",
 ]
 
@@ -308,7 +308,7 @@ dependencies = [
  "bladepilot-machines",
  "craft-plotter",
  "kurbo",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
 ]
 
 [[package]]
@@ -333,7 +333,7 @@ name = "bladepilot-sim"
 version = "0.10.0"
 dependencies = [
  "bladepilot-machines",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
 ]
 
 [[package]]
@@ -517,7 +517,7 @@ dependencies = [
  "semver",
  "serde",
  "serde_json",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
 ]
 
 [[package]]
@@ -772,7 +772,7 @@ version = "0.1.0"
 source = "git+https://github.com/storytold/craft-libs?rev=d84096ce140d5da629cb968ffd58dd46ce194a8d#d84096ce140d5da629cb968ffd58dd46ce194a8d"
 dependencies = [
  "kurbo",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
 ]
 
 [[package]]
@@ -781,7 +781,7 @@ version = "0.1.0"
 source = "git+https://github.com/storytold/craft-libs?rev=d84096ce140d5da629cb968ffd58dd46ce194a8d#d84096ce140d5da629cb968ffd58dd46ce194a8d"
 dependencies = [
  "kurbo",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
 ]
 
 [[package]]
@@ -860,7 +860,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a"
 dependencies = [
  "quote",
- "syn 3.0.10",
+ "syn 2.0.119",
 ]
 
 [[package]]
@@ -1864,9 +1864,9 @@ dependencies = [
 
 [[package]]
 name = "i_float"
-version = "5.0.0"
+version = "5.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9ecaff1ce29bcacd72cdf581ba6fce636ef4c4e0b2da7e7846dd0137d98141e2"
+checksum = "f22f48d61ab8407d1764ce387d6688028fb936c9f0e748f41c523ef90a29d449"
 dependencies = [
  "libm",
 ]
@@ -1879,9 +1879,9 @@ checksum = "14269ee362009550495e20650ff3c2bca14a8147fe251e216760381ffed90b6f"
 
 [[package]]
 name = "i_overlay"
-version = "9.2.1"
+version = "9.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c72f9301c5ab9d2c207a4bdfefbc0b22b7a9750816e49585d4e44904b76390c9"
+checksum = "9ea6d146a0109540379a0675cda4672426091ed788416d9e084f4e2d6d24ee7b"
 dependencies = [
  "i_float",
  "i_key_sort",
@@ -2352,7 +2352,7 @@ dependencies = [
  "jsonptr",
  "serde",
  "serde_json",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
 ]
 
 [[package]]
@@ -2377,9 +2377,9 @@ dependencies = [
 
 [[package]]
 name = "kurbo"
-version = "0.13.1"
+version = "0.13.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4b60dfc32f652b926df6192e55525b16d186c69d47876c3ead4da5cc9f8450e2"
+checksum = "d81955189231c3ba88324091588384f55ff31b2b651958892675a852cc0237ed"
 dependencies = [
  "arrayvec",
  "euclid",
@@ -2507,7 +2507,7 @@ dependencies = [
  "rangemap",
  "sha2 0.11.2",
  "stringprep",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
  "weezl 0.2.1",
 ]
 
@@ -2640,7 +2640,7 @@ dependencies = [
  "once_cell",
  "png",
  "serde",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
  "windows-sys 0.61.2",
 ]
 
@@ -2806,9 +2806,9 @@ dependencies = [
 
 [[package]]
 name = "nusb"
-version = "0.2.9"
+version = "0.2.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1de8b6d15f559f50760dad6c1b56fde4041f99dc96a08e55c2b41f44c7417ad9"
+checksum = "2df4e0fe9f44010e2093d0f235c57d2158a0a0992f04bb84994f4f67059c3159"
 dependencies = [
  "core-foundation",
  "core-foundation-sys",
@@ -3465,7 +3465,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "60dc65c0ff1a7ae1294b0c67b9f14baf70b644404010370171787bfac1038fc0"
 dependencies = [
  "libredox",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
 ]
 
 [[package]]
@@ -3773,9 +3773,9 @@ dependencies = [
 
 [[package]]
 name = "serde"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
+checksum = "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9"
 dependencies = [
  "serde_core",
  "serde_derive",
@@ -3795,18 +3795,18 @@ dependencies = [
 
 [[package]]
 name = "serde_core"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48"
+checksum = "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28"
 dependencies = [
  "serde_derive",
 ]
 
 [[package]]
 name = "serde_derive"
-version = "1.0.229"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348"
+checksum = "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -3826,9 +3826,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.154"
+version = "1.0.158"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+checksum = "32677bed4724cf5acfc0a6e253be59bdf934239bd35e0e5f7c67966db69bf39a"
 dependencies = [
  "itoa",
  "memchr",
@@ -4366,7 +4366,7 @@ dependencies = [
  "tauri-runtime",
  "tauri-runtime-wry",
  "tauri-utils",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
  "tokio",
  "tray-icon",
  "url",
@@ -4419,7 +4419,7 @@ dependencies = [
  "sha2 0.11.2",
  "syn 2.0.119",
  "tauri-utils",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
  "time",
  "url",
  "uuid",
@@ -4470,7 +4470,7 @@ dependencies = [
  "tauri",
  "tauri-plugin",
  "tauri-plugin-fs",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
  "url",
 ]
 
@@ -4493,7 +4493,7 @@ dependencies = [
  "tauri",
  "tauri-plugin",
  "tauri-utils",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
  "toml 1.2.3+spec-1.1.0",
  "url",
 ]
@@ -4516,7 +4516,7 @@ dependencies = [
  "serde",
  "serde_json",
  "tauri-utils",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
  "url",
  "webkit2gtk",
  "webview2-com",
@@ -4578,7 +4578,7 @@ dependencies = [
  "serde_json",
  "serde_with",
  "swift-rs",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
  "toml 1.2.3+spec-1.1.0",
  "url",
  "urlpattern",
@@ -4617,11 +4617,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.21"
+version = "2.0.28"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e"
+checksum = "4dc5c747d4823c24c0773989248e657999da4f3e6eba09d54d797c5f3f74dced"
 dependencies = [
- "thiserror-impl 2.0.21",
+ "thiserror-impl 2.0.28",
 ]
 
 [[package]]
@@ -4637,13 +4637,14 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.21"
+version = "2.0.28"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
+checksum = "285a655135c72c8fd80c76908cedb9aeff76faef0b3dc113efee16578a50aa0d"
 dependencies = [
  "proc-macro2",
  "quote",
  "syn 3.0.10",
+ "unicode-ident",
 ]
 
 [[package]]
@@ -4923,7 +4924,7 @@ dependencies = [
  "once_cell",
  "png",
  "serde",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
  "windows-sys 0.61.2",
 ]
 
@@ -5327,7 +5328,7 @@ version = "0.39.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b3a07132775117d6065853d9d1178157b8c90e228de47129d6bce2c7edebedfb"
 dependencies = [
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
  "windows",
  "windows-core",
 ]
@@ -5657,7 +5658,7 @@ dependencies = [
  "sha2 0.10.9",
  "soup3",
  "tao-macros",
- "thiserror 2.0.21",
+ "thiserror 2.0.28",
  "url",
  "webkit2gtk",
  "webkit2gtk-sys",
