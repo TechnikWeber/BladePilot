@@ -19,7 +19,7 @@ craft-plotter = { git = "https://github.com/storytold/craft-libs", rev = "d84096
 craft-silhouette-studio = { git = "https://github.com/storytold/craft-libs", rev = "d84096ce140d5da629cb968ffd58dd46ce194a8d" }
 
 kurbo = "0.13"
-usvg = "0.50"
+usvg = "0.51"
 nusb = "0.2"
 thiserror = "2"
 anyhow = "1"
